@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/clips/:path*", "destination": "/public/clips/:path*" }
+  ]
+}
