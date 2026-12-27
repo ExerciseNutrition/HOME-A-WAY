@@ -28,3 +28,6 @@ A small, mobile-first web app with no sign-in, no cookies, and no analytics.
 ## Local testing
 
 Run `npx vercel dev`. For the routing box, put `ANTHROPIC_API_KEY=...` in a `.env.local` file. Do not commit that file.
+
+
+
