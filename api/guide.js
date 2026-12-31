@@ -30,6 +30,13 @@ function isCrisis(text) {
   return CRISIS_PATTERNS.some((pattern) => pattern.test(text));
 }
 
+// Alcohol-related words always show the Junk Drawer items, without asking the AI.
+const ALCOHOL_PATTERN = /\b(alcohol|alcoholic|beer|wine|liquor|booze)\b/i;
+
+function isAlcoholTopic(text) {
+  return ALCOHOL_PATTERN.test(text);
+}
+
 function systemPrompt() {
   return (
     "You route a short sentence from a visitor to topic tags. " +
@@ -108,6 +115,10 @@ module.exports = async function handler(req, res) {
 
   if (isCrisis(text)) {
     return res.status(200).json({ crisis: true });
+  }
+
+  if (isAlcoholTopic(text)) {
+    return res.status(200).json({ tags: ["junk-drawer"] });
   }
 
   try {
