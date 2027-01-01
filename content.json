@@ -107,10 +107,24 @@
       "freeFullText": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10831891/"
     },
     {
-  "tag": "junk-drawer",
-  "title": "Alcohol consumption by aging adults in the United States: health benefits and detriments",
-  "studyType": "Review article",
-  "summary": "This review looks at alcohol consumption among 
+      "tag": "junk-drawer",
+      "title": "Alcohol consumption by aging adults in the United States: health benefits and detriments",
+      "studyType": "Review article",
+      "summary": "This review looks at alcohol consumption among older adults in the United States. It describes research on possible benefits of moderate drinking for aging adults, along with its risks. It also reviews international alcohol guidelines and notes that many countries have none specific to older adults.",
+      "citation": "Ferreira MP, Weems MK. Alcohol consumption by aging adults in the United States: health benefits and detriments. J Am Diet Assoc. 2008;108(10):1668-76. doi:10.1016/j.jada.2008.07.011",
+      "doi": "https://doi.org/10.1016/j.jada.2008.07.011",
+      "freeFullText": "https://digitalcommons.wayne.edu/nfsfrp/5"
+    },
+    {
+      "tag": "junk-drawer",
+      "title": "Alcohol consumption: the good, the bad, and the indifferent",
+      "studyType": "Review article",
+      "summary": "This review explains how the body absorbs, distributes, metabolises and removes alcohol, including differences between men and women. It discusses how drinking patterns and total amount relate to disease and death. It notes that moderate drinking is linked to a lower risk of death than abstaining or drinking heavily, and it reviews current alcohol guidelines.",
+      "citation": "Ferreira MP, Willoughby D. Alcohol consumption: the good, the bad, and the indifferent. Appl Physiol Nutr Metab. 2008;33(1):12-20. doi:10.1139/H07-175",
+      "doi": "https://doi.org/10.1139/H07-175",
+      "freeFullText": "https://digitalcommons.wayne.edu/nfsfrp/4"
+    }
+  ],
   "about": {
     "title": "Get Grounded: Feel Earth Meet Your Step",
     "quote": "There is no way home; home is the way.",
