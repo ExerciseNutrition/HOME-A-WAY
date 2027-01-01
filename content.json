@@ -28,6 +28,13 @@
       "theme": "Start at the beginning",
       "audioFile": "/clips/week-01.mp3",
       "transcript": "[OWNER: full transcript of the clip]",
+      "current": false
+    },
+    {
+      "week": "2027-01-01",
+      "theme": "A New Year, a Clear Start",
+      "audioFile": "/clips/week-02.mp3",
+      "transcript": "Happy New Year. As 2027 begins, many of us contemplate our alcohol consumption. Here is a clear place to start. A standard drink, regarding alcohol consumption, is about 350 mL of beer, 150 mL of wine, or 45 mL of spirits. The sizes differ, but each holds roughly the same amount of pure alcohol. The US dietary guidelines now say to consume less alcohol for better overall health. Canada's current guidance advises two drinks or fewer a week. Less is better. If you don't drink, it's best not to start. If you do drink, consider some alcohol-free days. If you're pregnant or trying to conceive, avoid alcohol. If you have alcohol dependence, or you find it hard to cut down, stopping completely is the best path, and help is available. Whatever you choose this year, start where you are.",
       "current": true
     }
   ],
