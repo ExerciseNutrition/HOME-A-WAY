@@ -1,0 +1,147 @@
+{
+  "headline": "Find your way home; start where you are.",
+  "supportLine": "Take one small step when you can, and come back whenever you need to.",
+  "thisWeekLabel": "This week's clip",
+  "clipNote": "A new clip arrives each week.",
+  "clipPlaceholder": "This week's clip is not ready yet. Please check back soon.",
+  "transcriptLabel": "Transcript",
+  "earlierClipsLabel": "Earlier clips",
+  "noEarlier": "No earlier clips yet.",
+  "browseLabel": "Browse all resources",
+  "findTitle": "Find support",
+  "readMoreLabel": "Read more",
+  "noArticle": "No article for this button yet.",
+  "noItems": "Nothing here yet.",
+  "routeLabel": "Or tell us in your own words.",
+  "routeButton": "Show matches",
+  "routeWorking": "Looking...",
+  "routeCrisisNote": "You can talk to someone now.",
+  "openLinkLabel": "Open link",
+  "notEvidenceLabel": "Not evidence-based",
+  "studyTypeLabel": "Study type",
+  "readFreeLabel": "Read the full study (free)",
+  "backLabel": "Back to home",
+  "aboutLabel": "About",
+  "clips": [
+    {
+      "week": "[OWNER: date of first clip]",
+      "theme": "Start at the beginning",
+      "audioFile": "/clips/week-01.mp3",
+      "transcript": "[OWNER: full transcript of the clip]",
+      "current": true
+    }
+  ],
+  "buttons": [
+    { "label": "Spiritual Practice", "tag": "spiritual-practice" },
+    { "label": "Exercise", "tag": "exercise" },
+    { "label": "Nutrition", "tag": "nutrition" },
+    { "label": "Junk Drawer", "tag": "junk-drawer", "subtitle": "Interesting information that doesn't fit neatly elsewhere." }
+  ],
+  "footer": [
+    "Need housing or local help? Call or text 211 in the US/Canada. Text options vary by region.",
+    "In crisis? Call or text 988 (US/Canada)."
+  ],
+  "websites": [
+    {
+      "name": "AskNoah.org",
+      "tag": "spiritual-practice",
+      "description": "Ask Noah International offers guidance on the seven Noahide laws for individuals, families, and communities.",
+      "url": "https://asknoah.org",
+      "notEvidenceBased": false
+    },
+    {
+      "name": "American College of Sports Medicine, Exercise is Medicine",
+      "tag": "exercise",
+      "description": "Guidance from the American College of Sports Medicine on making physical activity a standard part of health care.",
+      "url": "https://acsm.org/eim",
+      "notEvidenceBased": false
+    },
+    {
+      "name": "RealFood.gov",
+      "tag": "nutrition",
+      "description": "The official US Dietary Guidelines for Americans, 2025–2030, on eating whole, real foods.",
+      "url": "https://realfood.gov",
+      "notEvidenceBased": false
+    },
+    {
+      "name": "National Health Care for the Homeless Council",
+      "tag": "junk-drawer",
+      "description": "A national organisation focused on health care for people experiencing homelessness.",
+      "url": "https://nhchc.org",
+      "notEvidenceBased": false
+    },
+    {
+      "name": "When All Hell Breaks Loose: Stuff You Need to Survive When Disaster Strikes, by Cody Lundin",
+      "tag": "junk-drawer",
+      "description": "A practical guide to emergency preparedness, by a survival instructor.",
+      "url": "https://www.hoopladigital.com/ebook/13437587",
+      "notEvidenceBased": true
+    }
+  ],
+  "articles": [
+    {
+      "tag": "spiritual-practice",
+      "title": "Spirituality in serious illness and health",
+      "studyType": "Review paper",
+      "summary": "The authors reviewed research from 2000 to 2022 on spirituality and health. They found links between spiritual community and better health outcomes. An expert panel then recommended that spiritual care be part of whole-person care.",
+      "citation": "Balboni TA, VanderWeele TJ, Doan-Soares SD, Long KNG, Ferrell BR, Fitchett G, et al. Spirituality in serious illness and health. JAMA. 2022;328(2):184-97. doi:10.1001/jama.2022.11086",
+      "doi": "https://doi.org/10.1001/jama.2022.11086",
+      "freeFullText": null
+    },
+    {
+      "tag": "exercise",
+      "title": "You can change your life through sports-physical activity interventions to improve the health and well-being of adults experiencing homelessness: a mixed-methods systematic review",
+      "studyType": "Mixed-methods systematic review",
+      "summary": "This review looked at 17 studies of exercise and physical activity programmes for people experiencing homelessness. Participants described better mood, confidence, and self-belief. The measured results were limited and mostly inconclusive, so the authors say more research is needed. Group activities seemed to help the most.",
+      "citation": "Dawes J, Rogans-Watson R, Broderick J. You can change your life through sports-physical activity interventions to improve the health and well-being of adults experiencing homelessness: a mixed-methods systematic review. Br J Sports Med. 2024;58(8):444-58. doi:10.1136/bjsports-2023-107562",
+      "doi": "https://doi.org/10.1136/bjsports-2023-107562",
+      "freeFullText": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11041619/"
+    },
+    {
+      "tag": "nutrition",
+      "title": "Ultra-processed foods and human health: a systematic review and meta-analysis of prospective cohort studies",
+      "studyType": "Systematic review and meta-analysis of prospective cohort studies",
+      "summary": "This review combined studies that followed people over time. It found that people who ate more ultra-processed foods were more likely to develop conditions such as obesity, type 2 diabetes, and heart disease. These are associations, not proof that the foods cause the conditions, and the quality of the evidence is only low to moderate.",
+      "citation": "Vitale M, Costabile G, Testa R, D'Abbronzo G, Nettore IC, Macchia PE, et al. Ultra-processed foods and human health: a systematic review and meta-analysis of prospective cohort studies. Adv Nutr. 2024;15(1):100121. doi:10.1016/j.advnut.2023.09.009",
+      "doi": "https://doi.org/10.1016/j.advnut.2023.09.009",
+      "freeFullText": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10831891/"
+    },
+    {
+      "tag": "junk-drawer",
+      "title": "Alcohol consumption by aging adults in the United States: health benefits and detriments",
+      "studyType": "Review article",
+      "summary": "This review looks at alcohol consumption among older adults in the United States. It describes research on possible benefits of moderate drinking for aging adults, along with its risks. It also reviews international alcohol guidelines and notes that many countries have none specific to older adults.",
+      "citation": "Ferreira MP, Weems MK. Alcohol consumption by aging adults in the United States: health benefits and detriments. J Am Diet Assoc. 2008;108(10):1668-76. doi:10.1016/j.jada.2008.07.011",
+      "doi": "https://doi.org/10.1016/j.jada.2008.07.011",
+      "freeFullText": "https://digitalcommons.wayne.edu/nfsfrp/5"
+    },
+    {
+      "tag": "junk-drawer",
+      "title": "Alcohol consumption: the good, the bad, and the indifferent",
+      "studyType": "Review article",
+      "summary": "This review explains how the body absorbs, distributes, metabolises and removes alcohol, including differences between men and women. It discusses how drinking patterns and total amount relate to disease and death. It notes that moderate drinking is linked to a lower risk of death than abstaining or drinking heavily, and it reviews current alcohol guidelines.",
+      "citation": "Ferreira MP, Willoughby D. Alcohol consumption: the good, the bad, and the indifferent. Appl Physiol Nutr Metab. 2008;33(1):12-20. doi:10.1139/H07-175",
+      "doi": "https://doi.org/10.1139/H07-175",
+      "freeFullText": "https://digitalcommons.wayne.edu/nfsfrp/4"
+    }
+  ],
+  "about": {
+    "title": "Get Grounded: Feel Earth Meet Your Step",
+    "quote": "There is no way home; home is the way.",
+    "quoteBy": "Thich Nhat Hanh",
+    "intro": [
+      "This site is grounded in Noahide and Jewish thought and centres on God. It welcomes people of every faith, or none, who want to live with peace and well-being. It does not promote the worship of anything other than God.",
+      "Anyone, from any tradition, is welcome to lean on the seven Noahide laws as a basic path to righteousness:"
+    ],
+    "laws": [
+      "Respect the rule of law.",
+      "Do not worship idols.",
+      "Do not curse God.",
+      "Do not murder.",
+      "Do not steal.",
+      "Do not commit sexual immorality.",
+      "Do not harm living animals."
+    ],
+    "closing": "You do not need to change your beliefs to be here. You are welcome as you are."
+  }
+}
